@@ -56,6 +56,46 @@
     margin-top: var(--space-12);
   }
 
+  /* With the collie, it sits to the left of the wordmark and tagline, and
+     the nav lines up under the text rather than under the dog. */
+  .ap-header.has-collie {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .ap-header.has-collie > .ap-collie {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .ap-header.has-collie > .ap-header__main {
+    grid-column: 2;
+  }
+
+  .ap-header.has-collie > nav {
+    grid-column: 2;
+  }
+
+  /* Hovering anywhere on the header wags the tail, not just the dog. */
+  .ap-header.has-collie:hover .ap-collie__f1 {
+    animation: ap-wag-1 480ms step-end infinite;
+  }
+
+  .ap-header.has-collie:hover .ap-collie__f2 {
+    animation: ap-wag-2 480ms step-end infinite;
+  }
+
+  .ap-header.has-collie:hover .ap-collie__f3 {
+    animation: ap-wag-3 480ms step-end infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ap-header.has-collie:hover .ap-collie__f1,
+    .ap-header.has-collie:hover .ap-collie__f2,
+    .ap-header.has-collie:hover .ap-collie__f3 {
+      animation: none;
+    }
+  }
+
   .ap-wordmark.is-sub {
     color: var(--ink-soft) !important;
   }

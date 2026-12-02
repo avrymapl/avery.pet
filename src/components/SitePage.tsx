@@ -24,7 +24,7 @@ export function SitePage({
 }) {
   return (
     <div className="site">
-      <header className="ap-header">
+      <header className={collie ? "ap-header has-collie" : "ap-header"}>
         <div className="ap-header__main">
           <Link className="ap-wordmark" href="/">
             avery.pet
