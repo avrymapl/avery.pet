@@ -6,8 +6,9 @@ function Runs({ runs }: { runs: readonly CollieRun[] }) {
   ));
 }
 
-// The site's one mascot. It sits still until it's hovered, then wags its tail
-// (pure css: frames 1 → 2 → 3 → 2 at 120ms each). One per page at most.
+// The site's one mascot. It sits still until it (or the header it sits in) is
+// hovered, then wags its tail (pure css: frames 1 → 2 → 3 → 2 at 120ms each).
+// One per page at most.
 export function PixelCollie() {
   return (
     <span className="ap-collie" title="woof">
