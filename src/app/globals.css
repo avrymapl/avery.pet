@@ -190,9 +190,10 @@
 
   /* ---- long-form writing (the Kawaba grammar) ---- */
 
-  /* Articles fill the page column, lining up with the header and footer. */
+  /* Running text keeps to the measure, centred in the wider page column. */
   .article-content {
-    max-width: none;
+    max-width: var(--measure);
+    margin-inline: auto;
   }
 
   .article-content h1 {
