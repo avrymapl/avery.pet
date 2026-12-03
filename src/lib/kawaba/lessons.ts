@@ -9,7 +9,13 @@ export interface Lesson {
   summary: string;
 }
 
-export const lessons: Lesson[] = [];
+export const lessons: Lesson[] = [
+  {
+    slug: "sounds",
+    title: "sounds and spelling",
+    summary: "the seventeen letters, how syllables are built, where the stress falls, and your first word",
+  },
+];
 
 export function lessonHref(lesson: Lesson): string {
   return `/kawaba/lessons/${lesson.slug}`;

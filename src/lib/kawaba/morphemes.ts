@@ -3,7 +3,7 @@ const VOWELS = new Set(["a", "e", "i", "o", "u"]);
 // Punctuation that carries a glyph of its own. Each character is always
 // tokenized individually so a run like "((" renders as two glyphs rather than
 // being swept into a syllable.
-const PUNCTUATION = new Set(["(", ")", ",", "!", "?", "+", "-"]);
+const PUNCTUATION = new Set(["(", ")", ",", ".", "!", "?", "+", "-"]);
 
 // The hyphen-minus is written with the same character in both roles, so
 // splitMorphemes distinguishes them by context and emits a real minus sign
@@ -47,9 +47,10 @@ export function splitMorphemes(word: string): string[] {
     }
 
     const start = i;
-    if (!VOWELS.has(char)) i++; // optional onset consonant
+    // Case-insensitive, since names are capitalised (e.g. "Eweli").
+    if (!VOWELS.has(char.toLowerCase())) i++; // optional onset consonant
     if (!isBreak(word[i])) i++; // vowel
-    if (word[i] === "n") i++; // optional coda /n/
+    if (word[i]?.toLowerCase() === "n") i++; // optional coda /n/
     tokens.push(word.slice(start, i));
   }
 

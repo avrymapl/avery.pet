@@ -16,8 +16,10 @@ export function Glyphs({ word, glyphs }: { word: string; glyphs: Record<string, 
   return (
     <span className="glyphs" aria-hidden>
       {tokens.map((token, index) => {
-        const markup = glyphs[GLYPH_FILES[token] ?? token];
-        const gloss = morphemeGlosses[token];
+        // Glyphs have no case, so a capitalised name uses the same glyphs.
+        const key = token.toLowerCase();
+        const markup = glyphs[GLYPH_FILES[key] ?? key];
+        const gloss = morphemeGlosses[key];
 
         if (markup) {
           return (

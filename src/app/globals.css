@@ -387,6 +387,23 @@
     text-align: left;
   }
 
+  .lesson-pager {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-6);
+    margin-top: var(--space-12);
+    padding-top: var(--space-4);
+    border-top: 1px dotted var(--rule);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .lesson-pager a:last-child:not(:first-child) {
+    margin-left: auto;
+  }
+
   .article-content .lesson-empty {
     font: var(--text-meta);
     color: var(--ink-muted);
