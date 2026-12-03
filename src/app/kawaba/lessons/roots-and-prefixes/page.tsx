@@ -14,7 +14,7 @@ export default function KawabaLessonRootsAndPrefixes() {
       <h1>lesson 2 · roots and prefixes</h1>
       <Example kawaba="apun igin atun." translation="animals eat plants." />
       <p>
-        This lesson covers the single most important idea in Kawaba: <strong>roots are not words</strong>. A root is a bare idea. To use it in a sentence you have to tell it what job to do, and you do that with a <strong>prefix</strong>.
+        This lesson covers the difference between <strong>roots</strong> and <strong>words</strong> in Kawaba. A root is just a bare idea. To use it in a sentence you have to tell it what job to do, and you do that with a <strong>prefix</strong>.
       </p>
 
       <h2>new roots</h2>
@@ -75,7 +75,7 @@ export default function KawabaLessonRootsAndPrefixes() {
 
       <h2>roots need a prefix</h2>
       <p>
-        Take the root <strong>gin</strong>. On its own it isn&rsquo;t really a word. It&rsquo;s the bare <em>idea</em> of eating or drinking, without saying whether we&rsquo;re talking about a thing or an action. Add a prefix and it becomes one or the other:
+        Take the root <em>gin</em>. On its own it isn&rsquo;t really a word, it&rsquo;s just the idea of eating or drinking. To turn it into a thing or an action, we need to add a prefix:
       </p>
       <table>
         <tbody>
@@ -91,14 +91,14 @@ export default function KawabaLessonRootsAndPrefixes() {
           </tr>
         </tbody>
       </table>
+      <ul>
+        <li>
+          The prefix <strong>a-</strong> makes a <strong>noun</strong>: a word for a thing, a person, a place or an idea.        </li>
+        <li>
+          The prefix <strong>i-</strong> makes a <strong>verb</strong>: a word for something that happens or that someone does.        </li>
+      </ul>
       <p>
-        The prefix <strong>a-</strong> makes a <strong>noun</strong>: a word for a thing, a person, a place or an idea.
-      </p>
-      <p>
-        The prefix <strong>i-</strong> makes a <strong>verb</strong>: a word for something that happens or that someone does.
-      </p>
-      <p>
-        Every ordinary word in Kawaba starts with exactly one of these prefixes. There are five altogether, one for each vowel, and you&rsquo;ll meet the other three over the next few lessons. For now, <em>a-</em> and <em>i-</em> will take us a long way.
+        Every ordinary word in Kawaba starts with exactly one of these prefixes. There are five in total, one for each vowel, and you&rsquo;ll meet the other three over the next few lessons. For now, <em>a-</em> and <em>i-</em> will take us a long way.
       </p>
       <p>
         Any root can take any prefix. Some combinations are more useful than others, but they all mean something:
@@ -119,7 +119,7 @@ export default function KawabaLessonRootsAndPrefixes() {
           </tr>
           <tr>
             <td><strong>sun</strong></td>
-            <td><strong>asun</strong> a game, play, fun</td>
+            <td><strong>asun</strong> a game</td>
             <td><strong>isun</strong> to play</td>
           </tr>
           <tr>
@@ -133,26 +133,16 @@ export default function KawabaLessonRootsAndPrefixes() {
             <td><strong>imin</strong> to house, to shelter</td>
           </tr>
           <tr>
-            <td><strong>pun</strong></td>
-            <td><strong>apun</strong> an animal</td>
-            <td></td>
-          </tr>
-          <tr>
             <td><strong>tun</strong></td>
             <td><strong>atun</strong> a plant, a tree</td>
-            <td><strong>itun</strong> to plant, to grow (crops)</td>
-          </tr>
-          <tr>
-            <td><strong>la</strong></td>
-            <td><strong>ala</strong> a person, people</td>
-            <td></td>
+            <td><strong>itun</strong> to plant, to grow</td>
           </tr>
         </tbody>
       </table>
 
       <h3>the pronouns</h3>
       <p>
-        The pronouns aren&rsquo;t a special category in Kawaba, they&rsquo;re ordinary roots that take the noun prefix:
+        Pronouns aren&rsquo;t a special category in Kawaba, they&rsquo;re ordinary roots with the noun prefix:
       </p>
       <table>
         <tbody>
@@ -198,27 +188,17 @@ export default function KawabaLessonRootsAndPrefixes() {
       </p>
       <Callout>
         <p>
-          Kawaba does have a word for &ldquo;is&rdquo;, but it only appears in sentences like &ldquo;the dog is big&rdquo;, where there&rsquo;s no other verb. That&rsquo;s lesson 4.
+          Kawaba does have a word for &ldquo;is&rdquo;, but it only appears in sentences like &ldquo;the dog is big&rdquo;, where there&rsquo;s no other verb. That&rsquo;s covered in lesson 4.
         </p>
       </Callout>
 
-      <h2>reading glosses</h2>
+      <h2>glosses</h2>
       <p>
-        From now on, some examples will come with a gloss line underneath. Here&rsquo;s how to read one:
+        If you can't remember what a root in an example means, you can hover over any glyph to see its gloss. Try it on the example below!
       </p>
-      <Interlinear kawaba="apun igin atun" />
-      <ul>
-        <li>Each word in the top line lines up with its label below.</li>
-        <li>The hyphens split the word into its pieces.</li>
-        <li>
-          <span className="smallcaps">N</span> means the noun prefix <em>a-</em>; <span className="smallcaps">V</span> means the verb prefix <em>i-</em>.
-        </li>
-        <li>
-          The lowercase word is the root&rsquo;s keyword. It&rsquo;s a reminder of the root&rsquo;s core idea, not always the best translation. <em>gin</em> is glossed &ldquo;consume&rdquo; because it covers both eating and drinking.
-        </li>
-      </ul>
+      <Example kawaba="apun igin atun." translation="animals eat plants." />
       <p>
-        You don&rsquo;t have to use glosses yourself. They&rsquo;re there to make it obvious how each word is built.
+       A gloss is just a reminder of the root&rsquo;s core idea, not always the best translation. <em>gin</em> is glossed &ldquo;consume&rdquo; because it covers both eating and drinking. You don&rsquo;t have to use glosses yourself, they&rsquo;re just there to make it obvious how each word is built.
       </p>
 
       <LessonPager slug="roots-and-prefixes" />

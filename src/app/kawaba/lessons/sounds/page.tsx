@@ -22,7 +22,7 @@ export default function KawabaLessonSounds() {
       </p>
       <h3>consonants</h3>
       <p>
-        The consonants of Kawaba are pronounced the same way as in English, except for <em>j</em>, which is always the <em>y</em> of <em>yes</em> and never the <em>j</em> of <em>jump</em>.
+        The consonants of Kawaba are pronounced the same way as in English, except for <em>j</em>, which is always the <em>y</em> of &ldquo;yes&rdquo; and never the <em>j</em> of &ldquo;jump&rdquo;.
       </p>
       <table>
         <thead>
@@ -102,7 +102,7 @@ export default function KawabaLessonSounds() {
       </table>
       <Callout>
         <p>
-          The semivowels <strong>j</strong> and <strong>w</strong> are shorter and involve a glide to the following vowel, while the vowels <strong>/i/</strong> and <strong>/u/</strong> are longer and remain stable.
+          The semivowels /j/ and /w/ are shorter and have a glide to the following vowel, while the vowels /i/ and /u/ are longer and are stable.
         </p>
       </Callout>
 
@@ -114,19 +114,19 @@ export default function KawabaLessonSounds() {
         </span>
       </p>
       <p>
-        The vowel is the only required part of syllable. This means that there are no consonant clusters except after <em>n</em>, which is the only consonant that can appear at the end of a syllable.
+        The vowel is the only required part of a syllable. This means that there are no consonant clusters except after <em>n</em>, which is the only consonant that can appear at the end of a syllable.
       </p>
 
       <h3>the special letter n</h3>
       <p>
-        <em>n</em> is the odd one out in the alphabet, and that&rsquo;s deliberate. It has a job none of the other consonants share.
+        <em>n</em> is the odd one out in the Kawaba alphabet, because:
       </p>
       <ul>
         <li>
-          <strong>It&rsquo;s the only consonant that can close a syllable.</strong>
+          It&rsquo;s the only consonant that can close a syllable.
         </li>
         <li>
-          <strong>It only ever begins a grammatical word, never a root.</strong>
+          It only ever begins a grammatical word, never a root.
         </li>
       </ul>
       <p>
@@ -170,7 +170,7 @@ export default function KawabaLessonSounds() {
         </p>
       </Callout>
       <p>
-        Grammar words like <em>na</em> and <em>nen</em> have no stress at all. They lean onto the word that comes after them, a bit like English &ldquo;the&rdquo; or &ldquo;of&rdquo;.
+        Grammatical words like <em>na</em> and <em>nen</em> have no stress at all. They lean onto the word that comes after them, a bit like English &ldquo;the&rdquo; or &ldquo;of&rdquo;.
       </p>
 
       <h3>words don&rsquo;t melt together</h3>
@@ -190,7 +190,7 @@ export default function KawabaLessonSounds() {
 
       <h2>capitals and punctuation</h2>
       <p>
-        The only words that ever get a capital letter are <strong>names</strong> and sentences start with a lowercase letter. They also end with a full stop, question mark or exclamation mark, just like in English:
+        The only words that ever get a capital letter are <strong>names</strong>. Sentences start with a lowercase letter and end with a full stop, question mark or exclamation mark:
       </p>
       <Example
         kawaba="ala Eweli ipan."

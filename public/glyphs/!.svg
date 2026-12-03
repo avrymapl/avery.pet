@@ -5,17 +5,86 @@
    viewBox="0 0 6 12"
    version="1.1"
    id="svg4"
+   sodipodi:docname="glyphs.svg"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   inkscape:export-filename="/Users/avery/Downloads/glyphs.png"
+   inkscape:export-xdpi="360"
+   inkscape:export-ydpi="360"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
-     id="defs4" />
+     id="defs4">
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect31"
+       is_visible="true"
+       lpeversion="1" />
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect3-7"
+       is_visible="true"
+       lpeversion="1" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="true"
+     inkscape:zoom="17.244578"
+     inkscape:cx="101.27821"
+     inkscape:cy="32.184029"
+     inkscape:window-width="1472"
+     inkscape:window-height="829"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg4"
+     showguides="false"
+     inkscape:export-bgcolor="#ffffffff">
+    <inkscape:grid
+       id="grid4"
+       units="px"
+       originx="-108"
+       originy="-36"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#e50009"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="6"
+       enabled="true"
+       visible="true" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="6"
+       height="12"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
   <path
      style="fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"
      d="m 111,38 v 6"
      id="path31"
+     inkscape:path-effect="#path-effect31"
+     inkscape:original-d="m 111,38 c 0.0166,2.488113 0,3.333333 0,6"
+     sodipodi:nodetypes="cc"
      transform="translate(-108,-36)" />
   <path
-     style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
-     d="M 3,9.25 A 0.75,0.75 0 0 0 2.25,10 0.75,0.75 0 0 0 3,10.75 0.75,0.75 0 0 0 3.75,10 0.75,0.75 0 0 0 3,9.25 Z"
-     id="path32" />
+     style="fill:#000000;stroke-width:0.5;stroke-linecap:square"
+     d="m 109,33 c 0,-0.261799 0.10777,-0.521987 0.29289,-0.707107 C 109.47801,32.107773 109.7382,32 110,32 c 0.2618,0 0.52199,0.107773 0.70711,0.292893 C 110.89223,32.478013 111,32.738201 111,33 c 0,0.261799 -0.10777,0.521987 -0.29289,0.707107 C 110.52199,33.892227 110.2618,34 110,34 109.7382,34 109.47801,33.892227 109.29289,33.707107 109.10777,33.521987 109,33.261799 109,33 Z"
+     id="path1"
+     inkscape:path-effect="#path-effect3-7"
+     inkscape:original-d="m 109,33 c -0.37174,-0.249788 0.66666,-0.666667 1,-1 0.33333,-0.333333 0.66667,0.666666 1,1 0.33334,0.333333 -0.66667,0.666667 -1,1 -0.33333,0.333333 -0.62826,-0.750212 -1,-1 z"
+     sodipodi:nodetypes="sssss"
+     transform="translate(-107,-22.5)" />
 </svg>
