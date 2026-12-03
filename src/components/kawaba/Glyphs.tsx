@@ -11,16 +11,38 @@ const GLYPH_FILES: Record<string, string> = {
   "+": "plus",
 };
 
+// A name is a word starting with a capital letter (e.g. "Eweli").
+const NAME = /([A-Z][a-zA-Z]*)/;
+
+type Token = { name: string } | { morpheme: string };
+
+// Splits text into morphemes and punctuation, except that names are kept
+// whole so they can be written in the Latin alphabet instead of glyphs.
+function tokenize(text: string): Token[] {
+  return text
+    .split(NAME)
+    .flatMap((part, i): Token[] =>
+      i % 2 === 1 ? [{ name: part }] : splitMorphemes(part).map((morpheme) => ({ morpheme })),
+    );
+}
+
 export function Glyphs({ word, glyphs }: { word: string; glyphs: Record<string, string> }) {
-  const tokens = splitMorphemes(word);
+  const tokens = tokenize(word);
 
   return (
     <span className="glyphs" aria-hidden>
-      {tokens.map((token, index) => {
-        // Glyphs have no case, so a capitalised name uses the same glyphs.
-        const key = token.toLowerCase();
-        const markup = glyphs[GLYPH_FILES[key] ?? key];
-        const gloss = morphemeGlosses[key];
+      {tokens.map((item, index) => {
+        if ("name" in item) {
+          return (
+            <span key={index} className="glyph-name">
+              {item.name}
+            </span>
+          );
+        }
+
+        const token = item.morpheme;
+        const markup = glyphs[GLYPH_FILES[token] ?? token];
+        const gloss = morphemeGlosses[token];
 
         if (markup) {
           return (

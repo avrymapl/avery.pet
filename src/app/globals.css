@@ -318,12 +318,6 @@
     margin: var(--space-6) auto;
   }
 
-  .example-gloss {
-    margin-top: var(--space-1);
-    font: var(--text-body-small);
-    color: var(--ink-soft);
-  }
-
   .example-translation {
     margin-top: var(--space-1);
     font: var(--text-aside);
@@ -557,6 +551,12 @@
     display: block;
     width: auto;
     height: 100%;
+  }
+
+  /* Names aren't written in glyphs; they keep their Latin spelling. */
+  .glyph-name {
+    font: var(--text-subheading);
+    color: var(--ink);
   }
 
   .glyph-missing {

@@ -194,7 +194,6 @@ export default function KawabaLessonSounds() {
       </p>
       <Example
         kawaba="ala Eweli ipan."
-        gloss="N-person Avery V-sleep."
         translation="Avery is sleeping."
       />
       <p>

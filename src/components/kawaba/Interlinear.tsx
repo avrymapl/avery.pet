@@ -1,5 +1,17 @@
 import { generateGloss } from "@/lib/kawaba/dictionary";
-import { renderGloss } from "@/components/kawaba/Example";
+
+// Glosses set grammatical labels (N, V, 1, ...) in small caps.
+function renderGloss(gloss: string) {
+  return gloss.split(/([-.\s]+)/).map((part, i) =>
+    /^[A-Z0-9]*[A-Z][A-Z0-9]*$/.test(part) ? (
+      <span key={i} className="smallcaps">
+        {part}
+      </span>
+    ) : (
+      part
+    ),
+  );
+}
 
 // A word-by-word interlinear gloss: each Kawaba word stacked over its gloss,
 // so the two lines visibly line up. Used where a lesson explains how glosses
