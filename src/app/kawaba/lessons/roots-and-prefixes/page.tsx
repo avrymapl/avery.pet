@@ -1,7 +1,6 @@
 import { Article } from "@/components/Article";
 import { Callout } from "@/components/Callout";
 import { Example } from "@/components/kawaba/Example";
-import { Interlinear } from "@/components/kawaba/Interlinear";
 import { LessonPager } from "@/components/kawaba/LessonPager";
 
 export const metadata = {
@@ -194,7 +193,7 @@ export default function KawabaLessonRootsAndPrefixes() {
 
       <h2>glosses</h2>
       <p>
-        If you can't remember what a root in an example means, you can hover over any glyph to see its gloss. Try it on the example below!
+        If you can&rsquo;t remember what a root in an example means, you can hover over any glyph to see its gloss. Try it on the example below!
       </p>
       <Example kawaba="apun igin atun." translation="animals eat plants." />
       <p>

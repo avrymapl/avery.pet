@@ -20,6 +20,11 @@ export const lessons: Lesson[] = [
     title: "roots and prefixes",
     summary: "why roots aren't words, the noun and verb prefixes, the pronouns, and your first sentences",
   },
+  {
+    slug: "compounds",
+    title: "words from parts",
+    summary: "building words head first, how each new root narrows the meaning, and why there's often more than one right answer",
+  },
 ];
 
 export function lessonHref(lesson: Lesson): string {
