@@ -5,6 +5,7 @@ import { morphemeGlosses } from "@/lib/kawaba/dictionary";
 // because the filename can't contain it or because one character maps to two
 // different glyphs depending on context.
 const GLYPH_FILES: Record<string, string> = {
+  ".": "period",
   "-": "hyphen",
   [MINUS]: "minus",
   "+": "plus",
