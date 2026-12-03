@@ -227,13 +227,6 @@
     font-weight: 500;
   }
 
-  /* Italic correction: italic letters lean into the (narrow) space after
-     them, so a lone italic letter like "j" or "n" would look run together
-     with the next word. */
-  .article-content em {
-    padding-inline-end: 0.08em;
-  }
-
   .article-content code {
     font: var(--text-code);
   }
