@@ -190,8 +190,9 @@
 
   /* ---- long-form writing (the Kawaba grammar) ---- */
 
+  /* Articles fill the page column, lining up with the header and footer. */
   .article-content {
-    max-width: var(--measure);
+    max-width: none;
   }
 
   .article-content h1 {
