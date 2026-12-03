@@ -36,7 +36,7 @@ export default function KawabaLessonCompounds() {
       <h1>lesson 3 · words from parts</h1>
       <Example kawaba="alako ile apunga." translation="the child sees the dog." />
       <p>
-        With only 110 roots, Kawaba doesn&rsquo;t have a separate root for &ldquo;dog&rdquo;, &ldquo;child&rdquo;, &ldquo;language&rdquo;, &ldquo;teacher&rdquo;, and the other many thousands of things people need to talk about. Instead, it builds them. This lesson shows you how, and once you&rsquo;ve got it, you&rsquo;ll be able to unpack most Kawaba words without a dictionary.
+        With only 110 roots, Kawaba doesn&rsquo;t have a separate root for &ldquo;dog&rdquo;, &ldquo;child&rdquo;, &ldquo;language&rdquo;, and the many other thousands of things people need to talk about. Instead, it builds them. This lesson shows you how, and once you&rsquo;ve got it, you&rsquo;ll be able to unpack most Kawaba words without a dictionary.
       </p>
 
       <h2>new roots</h2>
@@ -93,7 +93,7 @@ export default function KawabaLessonCompounds() {
           ["alawa", "person who speaks", "speaker"],
         ]}
       />
-      <p>And a few built on other heads:</p>
+      <p>And a few built on other head roots:</p>
       <CompoundTable
         rows={[
           ["akawa", "kind of speaking", "language"],
@@ -106,7 +106,7 @@ export default function KawabaLessonCompounds() {
         The head always comes first. This is the opposite order to English, where the important part of a compound comes <em>last</em>: a &ldquo;house dog&rdquo; is a kind of dog, and a &ldquo;dog house&rdquo; is a kind of house. Kawaba puts the important part up front, so when you hear a word you know what it&rsquo;s about straight away, and the details arrive afterwards.
       </p>
       <p>
-        Getting the order right is important, because switching the head and modifier creates a completely different word:
+        This order is important. If you accidentally switch the head and modifier, you might end up saying something completely different to what you meant:
       </p>
       <div className="flex flex-row flex-wrap justify-center gap-x-12">
         <Example kawaba="apunmin" translation="pet" />
@@ -134,16 +134,24 @@ export default function KawabaLessonCompounds() {
       </p>
       <Callout>
         <p>
-          In Kawaba, the language is called <strong>akawaba</strong>, with the noun prefix. <em>Kawaba</em> without a prefix is just what we call it in English.
+          In Kawaba, the language is called <strong>akawaba</strong>, with the noun prefix. <em>Kawaba</em> without any prefix is just its name in English.
         </p>
       </Callout>
 
       <h2>several right answers</h2>
       <p>
-        There&rsquo;s often more than one way to build a word, and <em>apun</em> and <em>apunga</em> both work. <em>apun</em> means any animal and <em>apunga</em> is specifically a dog. Longer words are more specific, while shorter ones rely more on context. Over time, people settle on the <strong>shortest word that still makes sense</strong>, which is why &ldquo;dog&rdquo; is <em>apunga</em> and not something with five roots.
+        There&rsquo;s often more than one way to build a word depending on the context and how specific you want to be. Longer words are more specific, while shorter ones rely more on context. Over time, people may tend to settle on the <strong>shortest word that still makes sense</strong>.
       </p>
+        
+      <CompoundTable
+        rows={[
+          ["apun", "animal", "an animal"],
+          ["apunga", "close animal", "a dog"],
+          ["apungako", "small close animal", "a puppy"],
+        ]}
+      />
       <p>
-        You also can&rsquo;t always guess a word just from knowing what it means. &ldquo;The animal near us&rdquo; could have been a cat, or a sheep. Plenty of compounds work like little riddles: once someone tells you the answer, it makes perfect sense, and you won&rsquo;t forget it. That&rsquo;s what makes a good Kawaba word.
+        You also can&rsquo;t always guess a word just from knowing what it means. Plenty of compounds work like little riddles: once someone tells you the answer, it makes perfect sense, and you won&rsquo;t forget it. That&rsquo;s what makes a good Kawaba word.
       </p>
 
       <LessonPager slug="compounds" />
