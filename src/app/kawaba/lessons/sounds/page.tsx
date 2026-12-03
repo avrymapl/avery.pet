@@ -18,9 +18,12 @@ export default function KawabaLessonSounds() {
 
       <h2>the letters</h2>
       <p>
-        Kawaba uses <strong>17 letters</strong>: five vowels and twelve consonants.
+        Kawaba uses <strong>17 letters</strong>: 12 consonants and 5 vowels.
       </p>
       <h3>consonants</h3>
+      <p>
+        The consonants of Kawaba are pronounced the same way as in English, except for <em>j</em>, which is always the <em>y</em> of <em>yes</em> and never the <em>j</em> of <em>jump</em>.
+      </p>
       <table>
         <thead>
           <tr>
@@ -62,13 +65,11 @@ export default function KawabaLessonSounds() {
           </tr>
         </tbody>
       </table>
-      <Callout>
-        <p>
-          Watch out for <strong>j</strong>: it&rsquo;s always the <em>y</em> of &ldquo;yes&rdquo;, never the <em>j</em> of &ldquo;jump&rdquo;. Every Kawaba consonant also exists in English, so there&rsquo;s nothing new to learn here, just a few spellings to get used to.
-        </p>
-      </Callout>
 
       <h3>vowels</h3>
+      <p>
+        If you know Spanish, Japanese, Italian or Toki Pona, these are the same five vowels. They&rsquo;re always pronounced fully and are never reduced to &ldquo;uh&rdquo;, even in unstressed syllables. There are no long vowels and no diphthongs, and Kawaba has no tones.
+      </p>
       <table>
         <thead>
           <tr>
@@ -99,9 +100,6 @@ export default function KawabaLessonSounds() {
           </tr>
         </tbody>
       </table>
-      <p>
-        If you know Spanish, Japanese, Italian or Toki Pona, these are the same five vowels. They&rsquo;re always pronounced fully and clearly, even in unstressed syllables, so no turning them into &ldquo;uh&rdquo;. There are no long vowels and no diphthongs, and Kawaba has no tones.
-      </p>
       <Callout>
         <p>
           The semivowels <strong>j</strong> and <strong>w</strong> are shorter and involve a glide to the following vowel, while the vowels <strong>/i/</strong> and <strong>/u/</strong> are longer and remain stable.
@@ -116,17 +114,8 @@ export default function KawabaLessonSounds() {
         </span>
       </p>
       <p>
-        The vowel is the only required part. That gives you syllables like <strong>a</strong>, <strong>pu</strong>, <strong>gin</strong> and <strong>an</strong>, and nothing else.
+        The vowel is the only required part of syllable. This means that there are no consonant clusters except after <em>n</em>, which is the only consonant that can appear at the end of a syllable.
       </p>
-      <p>Two things follow straight away:</p>
-      <ol>
-        <li>
-          <strong>Consonants never cluster.</strong>
-        </li>
-        <li>
-          <strong><em>n</em> is the only consonant that can end a syllable.</strong>
-        </li>
-      </ol>
 
       <h3>the special letter n</h3>
       <p>
@@ -137,10 +126,7 @@ export default function KawabaLessonSounds() {
           <strong>It&rsquo;s the only consonant that can close a syllable.</strong>
         </li>
         <li>
-          <strong>It never begins a root.</strong>
-        </li>
-        <li>
-          <strong>Words that start with n are grammar words.</strong>
+          <strong>It only ever begins a grammatical word, never a root.</strong>
         </li>
       </ul>
       <p>
@@ -154,7 +140,7 @@ export default function KawabaLessonSounds() {
 
       <h2>stress</h2>
       <p>
-        Every ordinary Kawaba word has exactly <strong>one main stress</strong>, and you can always find it the same way: it&rsquo;s on the <strong>second syllable</strong>.
+        Every ordinary Kawaba word has exactly <strong>one main stress</strong>, and you can almost always find it on the <strong>second syllable</strong>.
       </p>
       <table>
         <thead>
@@ -165,26 +151,22 @@ export default function KawabaLessonSounds() {
         </thead>
         <tbody>
           <tr>
-            <td><strong>apunga</strong></td>
-            <td>a-<strong>PUN</strong>-ga</td>
-          </tr>
-          <tr>
-            <td><strong>igin</strong></td>
-            <td>i-<strong>GIN</strong></td>
-          </tr>
-          <tr>
             <td><strong>akawaba</strong></td>
             <td>a-<strong>KA</strong>-wa-ba</td>
           </tr>
           <tr>
-            <td><strong>alalanbude</strong></td>
-            <td>a-<strong>LA</strong>-lan-bu-de</td>
+            <td><strong>apunga</strong></td>
+            <td>a-<strong>PUN</strong>-ga</td>
+          </tr>
+          <tr>
+            <td><strong>ibegin</strong></td>
+            <td>i-<strong>BE</strong>-gin</td>
           </tr>
         </tbody>
       </table>
       <Callout>
         <p>
-          The real rule is &ldquo;stress the first root after the prefix&rdquo;, which you&rsquo;ll understand properly in the next lesson. In practice, that&rsquo;s always the second syllable.
+          Stress actually occurs on the first root after the prefix, which you&rsquo;ll understand properly in the next lesson. In ordinary words, that&rsquo;s always the second syllable.
         </p>
       </Callout>
       <p>
@@ -197,7 +179,7 @@ export default function KawabaLessonSounds() {
       </p>
       <p className="centred">
         <span>
-          <strong>apunga igin</strong> → <em>a-pun-ga</em> · <em>i-gin</em>, five syllables
+          <strong>apunga igin</strong> → <em>a-pun-ga</em> · <em>i-gin</em>
         </span>
       </p>
       <Callout>
@@ -208,7 +190,7 @@ export default function KawabaLessonSounds() {
 
       <h2>capitals and punctuation</h2>
       <p>
-        The only words that ever get a capital letter are <strong>names</strong>. Sentences start with a lowercase letter, and end with a full stop, question mark or exclamation mark, just like in English:
+        The only words that ever get a capital letter are <strong>names</strong> and sentences start with a lowercase letter. They also end with a full stop, question mark or exclamation mark, just like in English:
       </p>
       <Example
         kawaba="ala Eweli ipan."
@@ -216,7 +198,7 @@ export default function KawabaLessonSounds() {
         translation="Avery is sleeping."
       />
       <p>
-        Commas are rare in Kawaba, and when they appear they mean something. You&rsquo;ll meet the two places they show up in lessons 9 and 12.
+        Commas are used to separate clauses and certain elements in a sentence. You&rsquo;ll meet the two places they show up in lessons 9 and 12.
       </p>
 
       <h2>your first word</h2>
