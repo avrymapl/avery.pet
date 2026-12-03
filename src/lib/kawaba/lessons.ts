@@ -25,6 +25,11 @@ export const lessons: Lesson[] = [
     title: "words from parts",
     summary: "building words head first, how each new root narrows the meaning, and why there's often more than one right answer",
   },
+  {
+    slug: "describing",
+    title: "describing things",
+    summary: "the qualifier prefix, the copula, possessives like \u201cmy\u201d and \u201cyour\u201d, and names",
+  },
 ];
 
 export function lessonHref(lesson: Lesson): string {
