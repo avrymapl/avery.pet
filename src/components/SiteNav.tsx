@@ -10,6 +10,9 @@ export interface NavItem {
 
 export function SiteNav({ items }: { items: NavItem[] }) {
   const pathname = usePathname();
+  // A section's subpages (e.g. a single lesson) keep its nav item highlighted.
+  const isCurrent = (href: string) =>
+    pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
 
   return (
     <nav aria-label="site">
@@ -17,7 +20,7 @@ export function SiteNav({ items }: { items: NavItem[] }) {
         {items.map((item) =>
           item.href.startsWith("/") ? (
             <li key={item.href}>
-              <Link href={item.href} aria-current={pathname === item.href ? "page" : undefined}>
+              <Link href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>
                 {item.label}
               </Link>
             </li>

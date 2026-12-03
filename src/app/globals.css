@@ -343,6 +343,55 @@
     hyphens: none;
   }
 
+  /* ---- Kawaba lessons ---- */
+
+  /* A contents page: dotted rules like the update log, the lesson number set
+     in mono in the margin. Overrides the article's own list styling. */
+  .article-content .lesson-list {
+    display: block;
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    text-align: left;
+  }
+
+  .lesson-list li {
+    display: grid;
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: var(--space-3) 0;
+    border-bottom: 1px dotted var(--rule);
+  }
+
+  .lesson-list li:last-child {
+    border-bottom: none;
+  }
+
+  .lesson-number {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 28px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--fern);
+  }
+
+  .lesson-title {
+    font: var(--text-subheading);
+  }
+
+  .article-content .lesson-summary {
+    margin: var(--space-1) 0 0;
+    font: var(--text-body-small);
+    color: var(--ink-soft);
+    text-align: left;
+  }
+
+  .article-content .lesson-empty {
+    font: var(--text-meta);
+    color: var(--ink-muted);
+  }
+
   /* ---- Kawaba dictionary ---- */
 
   .dictionary-controls {
