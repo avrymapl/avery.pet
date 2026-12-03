@@ -2,7 +2,7 @@ import { Glyphs } from "@/components/kawaba/Glyphs";
 import { getGlyphMarkup } from "@/lib/kawaba/glyphs";
 import { generateGloss } from "@/lib/kawaba/dictionary";
 
-function renderGloss(gloss: string) {
+export function renderGloss(gloss: string) {
   return gloss.split(/([-.\s]+)/).map((part, i) =>
     /^[A-Z0-9]*[A-Z][A-Z0-9]*$/.test(part) ? (
       <span key={i} className="smallcaps">

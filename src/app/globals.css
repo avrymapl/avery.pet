@@ -334,6 +334,31 @@
     margin-top: var(--space-1);
   }
 
+  /* Word-by-word gloss: each word stacked over its gloss in a column. */
+  .interlinear {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-6);
+    margin: var(--space-6) auto;
+  }
+
+  .interlinear-word {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .interlinear-kawaba {
+    font: var(--text-subheading);
+    color: var(--ink);
+  }
+
+  .interlinear-gloss {
+    font: var(--text-body-small);
+    color: var(--ink-soft);
+  }
+
   .smallcaps {
     font-variant-caps: all-small-caps;
     letter-spacing: 0.02em;
@@ -389,11 +414,13 @@
     text-align: left;
   }
 
+  /* Previous on the left, contents in the middle, next on the right. On a
+     phone the three stack, each on its own line. */
   .lesson-pager {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: var(--space-2) var(--space-6);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: baseline;
+    gap: var(--space-2) var(--space-4);
     margin-top: var(--space-12);
     padding-top: var(--space-4);
     border-top: 1px dotted var(--rule);
@@ -402,8 +429,27 @@
     line-height: 20px;
   }
 
-  .lesson-pager a:last-child:not(:first-child) {
-    margin-left: auto;
+  .lesson-pager__next {
+    text-align: right;
+  }
+
+  @media (max-width: 40rem) {
+    .lesson-pager {
+      grid-template-columns: 1fr;
+    }
+
+    .lesson-pager__home {
+      order: -1;
+    }
+
+    .lesson-pager__previous:empty,
+    .lesson-pager__next:empty {
+      display: none;
+    }
+
+    .lesson-pager__next {
+      text-align: left;
+    }
   }
 
   .article-content .lesson-empty {

@@ -15,6 +15,11 @@ export const lessons: Lesson[] = [
     title: "sounds and spelling",
     summary: "the seventeen letters, how syllables are built, where the stress falls, and your first word",
   },
+  {
+    slug: "roots-and-prefixes",
+    title: "roots and prefixes",
+    summary: "why roots aren't words, the noun and verb prefixes, the pronouns, and your first sentences",
+  },
 ];
 
 export function lessonHref(lesson: Lesson): string {
